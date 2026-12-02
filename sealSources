@@ -1,10 +1,16 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Page Title</title>
+<title>Sources</title>
 </head>
 <body>
-  <h1>This is a Heading</h1>
-  <p>This is a paragraph.</p>
+<h1>Sources used</h1>
+<p><i>https://en.wikipedia.org/wiki/Pinniped#.</i></p>
+<p><i>https://www.fisheries.noaa.gov/seals-sea-lions</i></p>
+<p><i>https://www.worldwildlife.org/species/seal/</i></p>
+
+<h2>Contribute to helping seals!</h2>
+<p><i>https://www.marinemammalcenter.org/get-involved/ways-to-give/adopt-a-seal</i></p>
+<p><i>https://marinemammalcare.org/giving-guide/</i></p>
 </body>
 </html>
